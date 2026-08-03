@@ -72,9 +72,9 @@
 
 ## 🌍 Languages
 
-- 🇩🇿 Arabic — Native
 - ⵣ Kabyle — Native
-- 🇫🇷 French — Professional
+- 🇩🇿 Arabic — Fluent
+- 🇫🇷 French — Professional Working Proficiency
 - 🇬🇧 English — Intermediate
 
 ---
