@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" alt="GitHub Banner" width="100%">
+</p>
 <h1 align="center">Hi 👋, I'm MESSOUAF Nawal</h1>
 <h3 align="center">Bachelor's Degree in Computer Science</h3>
 <h4 align="center">Information Systems & Software Engineering</h4>
