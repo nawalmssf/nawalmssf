@@ -1,94 +1,135 @@
 <p align="center">
   <img src="banner.png" alt="GitHub Banner" width="100%">
 </p>
+
 <h1 align="center">Hi 👋, I'm MESSOUAF Nawal</h1>
-<h3 align="center">Bachelor's Degree in Computer Science</h3>
-<h4 align="center">Information Systems & Software Engineering</h4>
+
+<h3 align="center">
+Bachelor's Degree in Computer Science
+</h3>
+
+<h4 align="center">
+Information Systems & Software Engineering
+</h4>
 
 <p align="center">
-  Passionate about Cybersecurity, Networks and Software Engineering.
-  <br>
-  Currently expanding my knowledge in Networks & Embedded Systems and preparing for a Master's degree in Cybersecurity.
+Passionate about Cybersecurity, Networks and Software Engineering.
+<br>
+Currently expanding my knowledge in Networks & Embedded Systems while preparing for a Master's degree in Cybersecurity.
 </p>
 
 ---
 
-## 👩‍💻 About Me
+# 👩‍💻 About Me
 
-- 🎓 Bachelor's Degree in Computer Science
-- 🔐 Passionate about Cybersecurity
-- 🌐 Interested in Network Security & System Administration
-- 💻 Web Development Enthusiast
-- 📚 Always learning new technologies
-- 🎯 Goal: Become a Cybersecurity Engineer
+🎓 Bachelor's Degree in Computer Science
 
----
+🔐 Passionate about Cybersecurity
 
-## 🛠️ Tech Stack
+🌐 Interested in Network Security & System Administration
 
-### Programming Languages
+💻 Web Development Enthusiast
 
-![Java](https://skillicons.dev/icons?i=java)
-![PHP](https://skillicons.dev/icons?i=php)
-![JavaScript](https://skillicons.dev/icons?i=js)
+📚 Always learning new technologies
 
-### Web Technologies
-
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-
-### Database
-
-![MySQL](https://skillicons.dev/icons?i=mysql)
-
-### Operating Systems
-
-![Linux](https://skillicons.dev/icons?i=linux)
-![Windows](https://skillicons.dev/icons?i=windows)
-
-### Version Control
-
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
+🎯 Goal: Become a Cybersecurity Engineer
 
 ---
 
-## 📂 Featured Projects
+# 🛠 Tech Stack
 
-🔹 CAAR Digital Insurance Platform
+<p align="center">
 
-🔹 CampusConnect
+<img src="https://skillicons.dev/icons?i=java,php,js,html,css,mysql,git,github,linux,vscode" />
 
-🔹 Library Management System (Java Swing)
+</p>
 
-🔹 Cosmetic Website *(Coming Soon)*
-
----
-
-## 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nawalmssf&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nawalmssf&layout=compact&theme=github_dark)
-
----
-
-## 🌍 Languages
-
-- ⵣ Kabyle — Native
-- 🇩🇿 Arabic — Fluent
-- 🇫🇷 French — Professional Working Proficiency
-- 🇬🇧 English — Intermediate
-
----
-
-## 💼 Office Skills
+### Office Tools
 
 - Microsoft Word
 - Microsoft Excel
 
 ---
 
-## 📫 Contact
+# 📂 Featured Projects
 
-Coming Soon...
+### 🛡️ CAAR Digital Insurance Platform
+
+Insurance management platform developed as an academic project.
+
+---
+
+### 🎓 CampusConnect
+
+Student attendance management system.
+
+---
+
+### 📚 Library Management System
+
+Desktop application developed using Java Swing.
+
+---
+
+### 🌸 Cosmetic Website
+
+Modern e-commerce website *(Currently under development).*
+
+---
+
+# 📈 GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nawalmssf&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nawalmssf&layout=compact&theme=github_dark&hide_border=true"/>
+
+</p>
+
+---
+
+# 📚 Currently Learning
+
+- Cybersecurity
+- Network Security
+- Linux Administration
+- Embedded Systems
+- Secure Web Development
+
+---
+
+# 🎯 Current Goals
+
+- 🎓 Complete my academic journey
+- 🔐 Build practical cybersecurity projects
+- 🌐 Develop professional web applications
+- 📖 Learn new security technologies
+- 🚀 Build a strong software engineering portfolio
+
+---
+
+# 🌍 Languages
+
+| Language | Level |
+|-----------|-------|
+| ⵣ Kabyle | Native |
+| 🇩🇿 Arabic | Fluent |
+| 🇫🇷 French | C1 (TCF) |
+| 🇬🇧 English | Intermediate |
+
+---
+
+# 📫 Contact
+
+📧 **Email**
+
+**nawalmessouaf04@outlook.fr**
+
+---
+
+<p align="center">
+
+⭐ Thank you for visiting my profile ⭐
+
+</p>
