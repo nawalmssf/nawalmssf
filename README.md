@@ -1,118 +1,72 @@
 <p align="center">
-  <img src="banner.png" alt="GitHub Banner" width="100%">
+  <img src="banner.png" alt="Banner" width="100%">
 </p>
 
-<h1 align="center">Hi 👋, I'm MESSOUAF Nawal</h1>
+<h1 align="center">MESSOUAF Nawal</h1>
 
-<h3 align="center">
-Bachelor's Degree in Computer Science
-</h3>
-
-<h4 align="center">
+<p align="center">
+<b>Bachelor's Degree in Computer Science</b><br>
 Information Systems & Software Engineering
-</h4>
+</p>
 
 <p align="center">
-Passionate about Cybersecurity, Networks and Software Engineering.
-<br>
-Currently expanding my knowledge in Networks & Embedded Systems while preparing for a Master's degree in Cybersecurity.
+🔐 Aspiring Cybersecurity Engineer • 🌐 Network Enthusiast • 💻 Software Developer
 </p>
 
 ---
 
-# 👩‍💻 About Me
+## 👋 About Me
 
-🎓 Bachelor's Degree in Computer Science
+I'm a Computer Science graduate passionate about **Cybersecurity**, **Network Security**, and **Software Engineering**.
 
-🔐 Passionate about Cybersecurity
+I enjoy building reliable applications, learning new technologies, and continuously improving my technical skills through academic and personal projects.
 
-🌐 Interested in Network Security & System Administration
-
-💻 Web Development Enthusiast
-
-📚 Always learning new technologies
-
-🎯 Goal: Become a Cybersecurity Engineer
+My goal is to design secure, efficient, and scalable software while expanding my expertise in cybersecurity.
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,php,js,html,css,mysql,git,github,linux,vscode" />
-
+<img src="https://skillicons.dev/icons?i=java,php,js,html,css,mysql,git,github,linux,vscode"/>
 </p>
 
-### Office Tools
+---
 
-- Microsoft Word
-- Microsoft Excel
+## 🚀 Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| 🛡️ **CAAR Digital Insurance Platform** | Insurance management platform developed as an academic project. |
+| 🎓 **CampusConnect** | Student attendance management system. |
+| 📚 **Library Management System** | Desktop application developed with Java Swing. |
+| 🌸 **Cosmetic Website** | Modern cosmetic website currently under development. |
 
 ---
 
-# 📂 Featured Projects
+## 🎯 Current Focus
 
-### 🛡️ CAAR Digital Insurance Platform
-
-Insurance management platform developed as an academic project.
-
----
-
-### 🎓 CampusConnect
-
-Student attendance management system.
+- 🔐 Cybersecurity
+- 🌐 Network Security
+- 🖥️ Embedded Systems
+- 🐧 Linux Administration
+- ☁️ Cloud Fundamentals
 
 ---
 
-### 📚 Library Management System
-
-Desktop application developed using Java Swing.
-
----
-
-### 🌸 Cosmetic Website
-
-Modern e-commerce website *(Currently under development).*
-
----
-
-# 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
-
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=nawalmssf&show_icons=true&theme=github_dark&hide_border=true"/>
-
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nawalmssf&layout=compact&theme=github_dark&hide_border=true"/>
-
 </p>
 
 ---
 
-# 📚 Currently Learning
+## 🌍 Languages
 
-- Cybersecurity
-- Network Security
-- Linux Administration
-- Embedded Systems
-- Secure Web Development
-
----
-
-# 🎯 Current Goals
-
-- 🎓 Complete my academic journey
-- 🔐 Build practical cybersecurity projects
-- 🌐 Develop professional web applications
-- 📖 Learn new security technologies
-- 🚀 Build a strong software engineering portfolio
-
----
-
-# 🌍 Languages
-
-| Language | Level |
-|-----------|-------|
+| Language | Proficiency |
+|-----------|-------------|
 | ⵣ Kabyle | Native |
 | 🇩🇿 Arabic | Fluent |
 | 🇫🇷 French | C1 (TCF) |
@@ -120,16 +74,12 @@ Modern e-commerce website *(Currently under development).*
 
 ---
 
-# 📫 Contact
+## 📫 Contact
 
-📧 **Email**
-
-**nawalmessouaf04@outlook.fr**
+📧 **nawalmessouaf04@outlook.fr**
 
 ---
 
 <p align="center">
-
-⭐ Thank you for visiting my profile ⭐
-
+<i>Building secure and reliable software, one project at a time.</i>
 </p>
