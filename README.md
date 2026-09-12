@@ -9,9 +9,7 @@
 Information Systems & Software Engineering
 </p>
 
-<p align="center">
-🔐 Aspiring Cybersecurity Engineer • 🌐 Network Enthusiast • 💻 Software Developer
-</p>
+
 
 ---
 
