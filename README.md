@@ -11,17 +11,6 @@ Information Systems & Software Engineering
 
 
 
----
-
-## 👋 About Me
-
-I'm a Computer Science graduate passionate about **Cybersecurity**, **Network Security**, and **Software Engineering**.
-
-I enjoy building reliable applications, learning new technologies, and continuously improving my technical skills through academic and personal projects.
-
-My goal is to design secure, efficient, and scalable software while expanding my expertise in cybersecurity.
-
----
 
 ## 🛠 Tech Stack
 
